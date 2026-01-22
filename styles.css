@@ -1,0 +1,141 @@
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.elevenlabs-container {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 1024px) {
+  .elevenlabs-container {
+    width: 100%;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+  }
+}
+
+.contact-sales-team {
+  /* display: flex; */
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #1c1c1c;
+  color: white;
+  padding-left: 54px;
+}
+
+.lab-icon {
+  margin: 40px 0px 0px 22px;
+  display: flex;
+  justify-content: center;
+  width: 120px;
+  height: 78px;
+}
+.lab-icon a {
+  color: white;
+  text-decoration: none;
+  width: 100%;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.lab-icon a:hover {
+  color: grey;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.header-text {
+  font-size: 44px;
+  font-weight: 450;
+  margin-bottom: 22px;
+}
+
+.features-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-weight: 400;
+}
+.features {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.features img {
+  width: 20px;
+  height: 20px;
+}
+
+.testimonial-text {
+  margin: 54px 0px 0px 0px;
+  font-weight: 200;
+  font-size: 15px;
+}
+.brand-partners-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.brand-partners-container img {
+  width: 110px;
+  height: 100px;
+}
+
+.reviews-footer {
+  display: flex;
+  gap: 12px;
+  margin-top: 44px;
+}
+.reviews-footer img {
+  width: 34px;
+  height: 34px;
+}
+
+/* FORM  */
+
+.contact-sales-form {
+  display: flex;
+  flex-direction: column;
+
+  background-color: white;
+  color: black;
+  margin: 100px;
+  padding: 32px 20px 32px 20px;
+}
+
+.form-container label {
+  margin-top: 32px;
+}
+
+.form-header {
+  font-weight: 400;
+  font-size: 40px;
+  align-items: center;
+}
+
+.form-header-subtext {
+  font-weight: 280;
+  color: #313131;
+  align-items: center;
+  margin-top: 8px;
+  margin-bottom: 28px;
+}
+
+input {
+  margin-top: 12px;
+  margin-bottom: 24px;
+  border: solid 1px #d4d0d0;
+  border-radius: 8px;
+  width: 100%;
+  padding: 12px;
+}
+button {
+  background-color: #6b6a6a;
+  border-radius: 10px;
+  width: 12%;
+  height: 10%;
+  color: white;
+}
